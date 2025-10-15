@@ -41,7 +41,7 @@ Run the Application:
 
 python app.py
 
-The application should start on http://127.0.0.1:5000/.
+The application should start on http://localhost:5000/.
 
 Project Structure
 .
