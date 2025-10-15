@@ -1,4 +1,4 @@
-# Language-Identification-Using-Machine-Learning
+# Language Identification Using Machine Learning on Social Media Text
 
 This project is a web application that detects the language of input sentences, identifying whether the language is English or Hindi. Built with Flask as the backend framework, it uses a pre-trained LSTM model to classify the input language. The frontend is styled with Bootstrap to provide a responsive and visually appealing user experience.
 
